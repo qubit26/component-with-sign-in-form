@@ -3,7 +3,7 @@ import toast, {Toaster} from "react-hot-toast";
 import iconError from '../assets/icon-error.svg';
 
 const SignUpForm = () => {
-    const { register, handleSubmit, formState: { errors } } = useForm();
+    const { register, handleSubmit, reset, formState: { errors } } = useForm();
 
     const onSubmit = (data) => {
         
@@ -11,6 +11,7 @@ const SignUpForm = () => {
 
         if (Object.keys(errors).length === 0) {
             toast.success('Data submitted!');
+            reset();
         }
     }
 
