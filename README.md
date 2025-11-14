@@ -1,16 +1,9 @@
-# React + Vite
+# Sign-Up Form Demo
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## English
 
-Currently, two official plugins are available:
+This is a demonstration project showcasing a sign-up form. The technologies used include React, Vite, Tailwind CSS for styling, React Hook Form for form validation, and React Hot Toast for success notifications upon form submission. This project serves to demonstrate my frontend development skills.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Español
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Este es un proyecto demostrativo que presenta un formulario de registro. Las tecnologías utilizadas incluyen React, Vite, Tailwind CSS para el estilo, React Hook Form para la validación del formulario y React Hot Toast para las notificaciones de éxito al enviar el formulario. Este proyecto tiene como objetivo demostrar mis habilidades de desarrollo frontend.
