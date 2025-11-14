@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --font-poppins: 'Poppins', 'sans serif';
+  --color-custom-red-400: oklch(0.7353 0.1621 21.84);
+  --color-custom-green-400: oklch(0.7525 0.154 159.77);
+  --color-custom-purple-700: oklch(0.4986 0.124 287.12);
+  --color-custom-gray-900: oklch(0.3621 0.0228 292.1);
+  --color-custom-purple-350: oklch(0.7871 0.0413 290);
+}
